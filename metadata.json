@@ -1,0 +1,6 @@
+{
+  "name": "CHAGEE Mastermind Tea Code Quest",
+  "description": "CHAGEE-themed Mastermind promo campaign where members redeem 9 points for a token, submit a secret tea recipe guess, and share the grand prize pool upon promo period reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
